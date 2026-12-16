@@ -1,0 +1,3 @@
+Download sqlite-jdbc-3.36.0.3.jar (from https://github.com/xerial/sqlite-jdbc/releases
+or Maven Central: org.xerial:sqlite-jdbc:3.36.0.3) and place the .jar file in this folder.
+Version 3.36.0.3 is a single jar with no extra dependencies.
